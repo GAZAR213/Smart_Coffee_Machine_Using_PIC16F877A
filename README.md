@@ -85,12 +85,10 @@ Download `docs/Breadboard_Guide_3D.html` and open it in a web browser. It has an
 - Check the adapter's polarity before connecting it, and keep the protection diode.
 - Connect all grounds together.
 
-## Status
-
-The program logic was checked in a simulation on a computer. It has not yet been verified here by a mikroC build or on the hardware.
 
 ## Team
 
+- Ghaith Azar
 - Raghad Falayleh
 - Jana Abu Saad
-- Ghaith Azar
+
